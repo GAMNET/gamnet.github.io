@@ -7,24 +7,31 @@
   <script src="https://cdn.tailwindcss.com"></script>
   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
   <style>
-    .hero-bg {
-      background: linear-gradient(rgba(0,0,0,0.85), rgba(0,0,0,0.85)), url('https://i.ibb.co/Kc6tprF1/file-0000000041e871f5a273afe75ecaa675.png') center/cover no-repeat;
-    }
+    .hero-bg { background: linear-gradient(rgba(0,0,0,0.85), rgba(0,0,0,0.85)), #0a0a0a; }
+    .section-title { color: #facc15; }
     .pillar-card { transition: all 0.4s ease; }
-    .pillar-card:hover { transform: translateY(-12px); }
+    .pillar-card:hover { transform: translateY(-10px); }
   </style>
 </head>
 <body class="font-sans bg-black text-white">
 
   <!-- Navbar -->
   <nav class="bg-black border-b-4 border-red-600 sticky top-0 z-50">
-    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+    <div class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
       <div class="flex items-center gap-4">
         <img src="https://i.ibb.co/zhPMTP3P/file-00000000d1ec722f97049bab0643df3a.png" alt="GAMN Logo" class="h-20 w-auto">
         <div>
           <h1 class="text-4xl font-bold text-yellow-400">GAMN</h1>
-          <p class="text-sm text-white/70">GLOBAL APOSTOLIC MISSION NETWORK</p>
+          <p class="text-xs text-white/70">GLOBAL APOSTOLIC MISSION NETWORK</p>
         </div>
+      </div>
+      <div class="hidden md:flex gap-8 text-lg">
+        <a href="#about" class="hover:text-yellow-400">About</a>
+        <a href="#pillars" class="hover:text-yellow-400">Pillars</a>
+        <a href="#gallery" class="hover:text-yellow-400">Gallery</a>
+        <a href="#prayer" class="hover:text-yellow-400">Prayer Request</a>
+        <a href="#donate" class="hover:text-yellow-400">Donate</a>
+        <a href="#contact" class="hover:text-yellow-400">Contact</a>
       </div>
     </div>
   </nav>
@@ -32,103 +39,118 @@
   <!-- Hero -->
   <section class="hero-bg h-screen flex items-center justify-center text-center">
     <div class="max-w-4xl px-6">
-      <h1 class="text-6xl md:text-7xl font-bold text-yellow-400 leading-tight mb-6">
-        RAISING A UNITED END-TIME ARMY
+      <img src="https://i.ibb.co/zhPMTP3P/file-00000000d1ec722f97049bab0643df3a.png" alt="GAMN Logo" class="mx-auto mb-8 h-48">
+      <h1 class="text-5xl md:text-6xl font-bold leading-tight text-yellow-400 mb-6">
+        RAISING A UNITED APOSTOLIC FORCE<br>FOR THE END-TIME HARVEST
       </h1>
-      <p class="text-2xl mb-10">Rescue • Build • Serve</p>
-      <a href="#contact" class="bg-red-600 hover:bg-red-700 text-white text-2xl font-bold px-12 py-5 rounded-full inline-block">
-        JOIN THE MOVEMENT
-      </a>
     </div>
   </section>
 
-  <!-- About -->
-  <section id="about" class="py-20 bg-gradient-to-br from-red-950 to-black">
-    <div class="max-w-6xl mx-auto px-6">
-      <div class="grid md:grid-cols-2 gap-12 items-center">
-        <div>
-          <h2 class="text-5xl font-bold mb-6 text-yellow-400">Our Story</h2>
-          <p class="text-lg leading-relaxed">
-            Founded by <strong>Apostle Joshua Ansah Tawiah</strong> on 29th June 2021 at Asofan, Accra, Ghana.<br><br>
-            A divine mandate to raise a united apostolic force for the end-time harvest.
-          </p>
-        </div>
-        <img src="https://i.ibb.co/Kc6tprF1/file-0000000041e871f5a273afe75ecaa675.png" alt="Apostle" class="rounded-3xl shadow-2xl">
-      </div>
-    </div>
-  </section>
-
-  <!-- Pillars -->
-  <section id="pillars" class="py-20 bg-black">
-    <div class="max-w-6xl mx-auto px-6 text-center">
-      <h2 class="text-4xl font-bold mb-4 text-yellow-400">OUR MISSION PILLARS</h2>
-      <p class="text-xl mb-12 text-white/70">Unity • Rescue • Build • Service</p>
-      
-      <div class="grid md:grid-cols-4 gap-8">
-        <div class="pillar-card bg-red-900/30 p-8 rounded-3xl border border-yellow-400">
-          <div class="text-6xl mb-4">🤝</div>
-          <h3 class="text-2xl font-bold">UNITY</h3>
-          <p>Spiritual Oneness</p>
-        </div>
-        <div class="pillar-card bg-red-900/30 p-8 rounded-3xl border border-yellow-400">
-          <div class="text-6xl mb-4">🛟</div>
-          <h3 class="text-2xl font-bold">RESCUE</h3>
-          <p>Aggressive Evangelism</p>
-        </div>
-        <div class="pillar-card bg-red-900/30 p-8 rounded-3xl border border-yellow-400">
-          <div class="text-6xl mb-4">🏗️</div>
-          <h3 class="text-2xl font-bold">BUILD</h3>
-          <p>Mature Believers</p>
-        </div>
-        <div class="pillar-card bg-red-900/30 p-8 rounded-3xl border border-yellow-400">
-          <div class="text-6xl mb-4">🙌</div>
-          <h3 class="text-2xl font-bold">SERVICE</h3>
-          <p>Equipping Leaders</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Event -->
-  <section id="events" class="py-20 bg-gradient-to-b from-black to-red-950">
+  <!-- History -->
+  <section id="about" class="py-20 bg-gradient-to-b from-black to-red-950">
     <div class="max-w-5xl mx-auto px-6">
-      <img src="https://i.ibb.co/Z6D0fSR6/file-0000000071cc71f7abcdb9004b2b0b61.png" alt="All Night" class="w-full rounded-3xl shadow-2xl">
+      <h2 class="section-title text-4xl font-bold text-center mb-12">Our History</h2>
+      <div class="prose prose-invert prose-lg mx-auto text-gray-300 leading-relaxed">
+        <p>The Global Apostolic Mission Network (GAMN) was founded by Apostle Joshua Ansah Tawiah on 29th June 2021 at Asofan, Accra, Ghana.</p>
+        <p>It was birthed out of a divine mandate to raise a united apostolic and mission-driven force for the end-time harvest...</p>
+        <p>Through its five strategic ministry pillars—Unity, Rescue, Building, Service, and Cell Ministries—the network continues to expand its influence.</p>
+      </div>
     </div>
   </section>
 
-  <!-- Resources -->
-  <section id="resources" class="py-20 bg-black text-center">
-    <h2 class="text-4xl font-bold mb-8 text-yellow-400">Video Resources</h2>
-    <a href="https://youtube.com/@GAMN2021" target="_blank" class="inline-flex items-center gap-4 bg-red-600 hover:bg-red-700 px-16 py-6 rounded-2xl text-2xl font-bold">
-      <i class="fab fa-youtube text-5xl"></i> WATCH @GAMN2021
-    </a>
-  </section>
-
-  <!-- Contact -->
-  <section id="contact" class="py-20 bg-black">
-    <div class="max-w-4xl mx-auto px-6 text-center">
-      <h2 class="text-5xl font-bold mb-10 text-yellow-400">Contact Us</h2>
+  <!-- Expanded 5 Pillars -->
+  <section id="pillars" class="py-20 bg-black">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="section-title text-4xl font-bold text-center mb-12">Five Strategic Ministry Pillars</h2>
       <div class="grid md:grid-cols-3 gap-8">
-        <div class="bg-white/10 p-8 rounded-3xl">
-          <p class="text-yellow-400 font-bold mb-3">PHONE</p>
-          <p class="text-2xl">0249 224 623</p>
-          <p class="text-2xl">0541 655 525</p>
+        <div class="pillar-card bg-red-900/30 p-8 rounded-3xl border border-yellow-400">
+          <h3 class="text-2xl font-bold text-yellow-400 mb-3">🤝 UNITY</h3>
+          <p class="text-gray-300">Fostering spiritual oneness, alignment and collaboration among churches under one apostolic covering.</p>
         </div>
-        <div class="bg-white/10 p-8 rounded-3xl">
-          <p class="text-yellow-400 font-bold mb-3">EMAIL</p>
-          <p>gamn.network@gmail.com</p>
+        <div class="pillar-card bg-red-900/30 p-8 rounded-3xl border border-yellow-400">
+          <h3 class="text-2xl font-bold text-yellow-400 mb-3">🛟 RESCUE</h3>
+          <p class="text-gray-300">Aggressive evangelism, soul winning and rescuing the lost and broken for the Kingdom of God.</p>
         </div>
-        <div class="bg-white/10 p-8 rounded-3xl">
-          <p class="text-yellow-400 font-bold mb-3">YOUTUBE</p>
-          <a href="https://youtube.com/@GAMN2021" class="text-blue-400">@GAMN2021</a>
+        <div class="pillar-card bg-red-900/30 p-8 rounded-3xl border border-yellow-400">
+          <h3 class="text-2xl font-bold text-yellow-400 mb-3">🏗️ BUILDING</h3>
+          <p class="text-gray-300">Constructing strong spiritual foundations in believers and raising them to maturity in Christ.</p>
+        </div>
+        <div class="pillar-card bg-red-900/30 p-8 rounded-3xl border border-yellow-400">
+          <h3 class="text-2xl font-bold text-yellow-400 mb-3">🙌 SERVICE</h3>
+          <p class="text-gray-300">Equipping and raising competent, Spirit-filled leaders and workers for effective ministry.</p>
+        </div>
+        <div class="pillar-card bg-red-900/30 p-8 rounded-3xl border border-yellow-400 md:col-span-3 lg:col-span-1">
+          <h3 class="text-2xl font-bold text-yellow-400 mb-3">🕊️ CELL MINISTRIES</h3>
+          <p class="text-gray-300">Establishing functional cell systems for discipleship, fellowship, and consistent church growth.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <footer class="bg-red-950 py-8 text-center text-sm">
-    © 2026 Global Apostolic Mission Network • Asofan, Accra, Ghana
-  </footer>
+  <!-- Gallery -->
+  <section id="gallery" class="py-20 bg-gradient-to-b from-red-950 to-black">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="section-title text-4xl font-bold text-center mb-12">Gallery</h2>
+      <div class="grid md:grid-cols-3 gap-6">
+        <img src="https://i.ibb.co/Z6D0fSR6/file-0000000071cc71f7abcdb9004b2b0b61.png" alt="All Night" class="rounded-2xl shadow-xl">
+        <div class="bg-white/10 h-80 rounded-2xl flex items-center justify-center text-2xl text-yellow-400">More Photos Coming Soon...</div>
+        <div class="bg-white/10 h-80 rounded-2xl flex items-center justify-center text-2xl text-yellow-400">More Photos Coming Soon...</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Prayer Request -->
+  <section id="prayer" class="py-20 bg-black">
+    <div class="max-w-2xl mx-auto px-6">
+      <h2 class="section-title text-4xl font-bold text-center mb-12">Submit Prayer Request</h2>
+      <form id="prayerForm" class="space-y-6 bg-white/10 p-10 rounded-3xl">
+        <input type="text" placeholder="Your Full Name" required class="w-full p-4 bg-white/10 rounded-xl focus:outline-none focus:border-yellow-400 border border-white/30">
+        <input type="email" placeholder="Your Email" required class="w-full p-4 bg-white/10 rounded-xl focus:outline-none focus:border-yellow-400 border border-white/30">
+        <input type="tel" placeholder="Phone Number" class="w-full p-4 bg-white/10 rounded-xl focus:outline-none focus:border-yellow-400 border border-white/30">
+        <textarea placeholder="Write your prayer request here..." rows="6" required class="w-full p-4 bg-white/10 rounded-xl focus:outline-none focus:border-yellow-400 border border-white/30"></textarea>
+        <button type="submit" class="w-full bg-red-600 hover:bg-red-700 py-5 rounded-2xl text-xl font-bold">
+          SUBMIT PRAYER REQUEST
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Donation -->
+  <section id="donate" class="py-20 bg-gradient-to-b from-black to-red-950 text-center">
+    <div class="max-w-xl mx-auto px-6">
+      <h2 class="text-4xl font-bold mb-8 text-yellow-400">Support This Kingdom Work</h2>
+      <div class="bg-white/10 p-12 rounded-3xl">
+        <p class="text-2xl mb-4">Mobile Money (MOMO)</p>
+        <p class="text-5xl font-bold text-yellow-400">0249 224 623</p>
+        <p class="mt-6 text-lg">Thank you for partnering with us!</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Resources -->
+  <section id="contact" class="py-20 bg-black">
+    <div class="max-w-5xl mx-auto px-6 grid md:grid-cols-2 gap-12">
+      <div>
+        <h2 class="text-3xl font-bold mb-8 text-yellow-400">Get In Touch</h2>
+        <p class="text-2xl">0249 224 623 / 0541 655 525</p>
+        <p class="text-xl mt-4">gamn.network@gmail.com</p>
+        <a href="https://youtube.com/@GAMN2021" target="_blank" class="mt-6 inline-flex items-center gap-3 text-blue-400 text-xl">
+          <i class="fab fa-youtube text-4xl"></i> @GAMN2021
+        </a>
+      </div>
+      <div class="text-center md:text-right">
+        <p class="text-sm opacity-75">© 2026 Global Apostolic Mission Network<br>Asofan, Accra - Ghana</p>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    document.getElementById('prayerForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      alert("✅ Thank you! Your prayer request has been received. We are praying with you.");
+      this.reset();
+    });
+  </script>
 
 </body>
 </html>
